@@ -1,0 +1,7 @@
+streamlit
+pandas
+openpyxl
+requests
+duckduckgo-search
+google-genai
+pydantic
